@@ -1,4 +1,6 @@
+# Overview
 
+This definitely needs to happen at some point. Always thought it was strange to have two package management systems running in parallel, so I'm glad I can move away from Bower entirely. There are a few steps to this though. Gathering thoughts and resources here for future reference.
 
 # Resources
 
