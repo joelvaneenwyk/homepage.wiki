@@ -2,8 +2,14 @@
 
 This definitely needs to happen at some point. Always thought it was strange to have two package management systems running in parallel, so I'm glad I can move away from Bower entirely. There are a few steps to this though. Gathering thoughts and resources here for future reference.
 
+As of January 29, 2019 it seems that there is a new player ([Parcel JS](https://parceljs.org/)) that seems promising as well.
+
 # Resources
 
+These are updated by priority/time, so look at the ones near the top.
+
+* [NPM, Gulp, Grunt, Yarn, Bower... What? When? How? The confusion is killing me! : webdev](https://www.reddit.com/r/webdev/comments/83e8ah/npm_gulp_grunt_yarn_bower_what_when_how_the/)
+* [13 Best Node.js build systems / task runners as of 2019 - Slant](https://www.slant.co/topics/1276/~best-node-js-build-systems-task-runners)
 * [NPM for Everything](http://beletsky.net/2015/04/npm-for-everything.html)
 * [Frontend - Backend workflow, using npm](https://dev.to/davidlaym/frontend---backend-workflow-using-npm)
 * [The State of JavaScript Frameworks, 2017 | Part 3: Back-End Frameworks](https://www.npmjs.com/npm/the-state-of-javascript-frameworks-2017-part-3-back-end-frameworks)
