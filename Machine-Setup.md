@@ -15,3 +15,4 @@
 * Yarn
 * Heroku CLI
 * 10x Editor
+* VLC Player
