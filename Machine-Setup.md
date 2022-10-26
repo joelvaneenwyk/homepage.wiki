@@ -6,6 +6,7 @@
 
 ### Optional Tools
 
+* InSync
 * Zoom
 * HxD Hex Editor
 * Sublime
