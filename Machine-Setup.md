@@ -24,3 +24,7 @@
 * 10x Editor
 * VLC Player
 * PabloDraw
+
+## Syncing Tools
+
+* [Syncthing](https://syncthing.net/)
