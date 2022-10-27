@@ -3,7 +3,7 @@
 ## Windows 11
 
 * [Download and Install Wire](https://wire.com/en/download/)
-* [Insync - Google Drive, OneDrive, and Dropbox Syncing on Linux, Windows & Mac](https://www.insynchq.com/)
+* [Insync](https://www.insynchq.com/)
 * [iA Writer](https://ia.net/writer)
 
 ### Optional Tools
