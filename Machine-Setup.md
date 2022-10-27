@@ -6,7 +6,7 @@
 * [Insync](https://www.insynchq.com/)
 * [iA Writer](https://ia.net/writer)
 * [JetBrains Toolbox App](https://www.jetbrains.com/toolbox-app/)
-* [winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/)
+* [Install](https://aka.ms/getwinget) [winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/)
 * [Visual Studio Code](https://code.visualstudio.com/)
   * [winget](https://winget.run/pkg/Microsoft/VisualStudioCode): `winget install -e --id Microsoft.VisualStudioCode`
 
