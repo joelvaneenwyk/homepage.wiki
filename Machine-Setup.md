@@ -6,6 +6,7 @@
 * [Insync](https://www.insynchq.com/)
 * [iA Writer](https://ia.net/writer)
 * [JetBrains Toolbox App](https://www.jetbrains.com/toolbox-app/)
+* [winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/)
 
 ### Optional Tools
 
