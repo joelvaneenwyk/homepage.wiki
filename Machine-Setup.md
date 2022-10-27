@@ -8,6 +8,7 @@
 * [Visual Studio Code](https://code.visualstudio.com/)
   * [winget](https://winget.run/pkg/Microsoft/VisualStudioCode): `winget install -e --id Microsoft.VisualStudioCode`
 * [Git for Windows](https://gitforwindows.org/)
+  * ⚠️ Enable [Symbolic Links](https://github.com/git-for-windows/git/wiki/Symbolic-Links) during install.
 * [Zoom](https://zoom.us/support/download)
 
 ### Optional Tools
