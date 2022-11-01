@@ -13,6 +13,7 @@ This is the selection of products installed on a new Windows machine.
   * ⚠️ Enable [Symbolic Links](https://github.com/git-for-windows/git/wiki/Symbolic-Links) during install.
 * [GitHub Desktop](https://desktop.github.com/)
 * [Zoom](https://zoom.us/support/download)
+* [Royal TS](https://www.royalapps.com/ts/win/features)
 
 ### Optional Tools
 
