@@ -1,6 +1,8 @@
 ## Windows 11
 
-* [Download and Install Wire](https://wire.com/en/download/)
+This is the selection of products installed on a new Windows machine.
+
+* [Wire](https://wire.com/en/download/)
 * [Insync](https://www.insynchq.com/)
 * [iA Writer](https://ia.net/writer)
 * [JetBrains Toolbox App](https://www.jetbrains.com/toolbox-app/)
@@ -14,7 +16,6 @@
 
 ### Optional Tools
 
-* Zoom
 * HxD Hex Editor
 * Sublime
 * KeePass
