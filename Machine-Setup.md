@@ -2,6 +2,8 @@
 
 This is the selection of products installed on a new Windows machine.
 
+* Enable Windows [Developer Mode](https://learn.microsoft.com/en-us/windows/apps/get-started/developer-mode-features-and-debugging)
+  * This is required so that you can create symbolic links without running as administrator.
 * [Wire](https://wire.com/en/download/)
 * [Insync](https://www.insynchq.com/)
 * [iA Writer](https://ia.net/writer)
