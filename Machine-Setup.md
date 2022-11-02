@@ -14,7 +14,13 @@ This is the selection of products installed on a new Windows machine.
 * [GitHub Desktop](https://desktop.github.com/)
 * [Zoom](https://zoom.us/support/download)
 * [Royal TS](https://www.royalapps.com/ts/win/features)
-* [Scoop](https://scoop.sh/)
+* Install [Scoop](https://scoop.sh/). Open a PowerShell terminal (version 5.1 or later) and run:
+    ```pwsh
+    # Optional: Needed to run a remote script the first time
+    Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+    irm get.scoop.sh | iex
+    ```
+* [Install Hugo](https://gohugo.io/getting-started/installing/): `scoop install hugo-extended`
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
   * `winget install -e --id Docker.DockerDesktop`
 * [Microsoft C++ Build Tools - Visual Studio](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
