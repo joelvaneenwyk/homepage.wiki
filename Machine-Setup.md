@@ -16,6 +16,9 @@ This is the selection of products installed on a new Windows machine.
 * [Royal TS](https://www.royalapps.com/ts/win/features)
 * [Scoop](https://scoop.sh/)
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+  * `winget install -e --id Docker.DockerDesktop`
+* [Microsoft C++ Build Tools - Visual Studio](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
+  * `winget install Microsoft.VisualStudio.2022.BuildTools`
 
 ### Optional Tools
 
