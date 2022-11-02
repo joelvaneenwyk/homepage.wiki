@@ -8,7 +8,8 @@ This is the selection of products installed on a new Windows machine.
 * [Insync](https://www.insynchq.com/)
 * [iA Writer](https://ia.net/writer)
 * [JetBrains Toolbox App](https://www.jetbrains.com/toolbox-app/)
-* [winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/) - [install](https://aka.ms/getwinget)
+  * Install [CLion](https://www.jetbrains.com/clion/)
+* [Install](https://aka.ms/getwinget) [winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/)
 * [Visual Studio Code](https://code.visualstudio.com/)
   * `winget install -e --id Microsoft.VisualStudioCode`
 * [Git for Windows](https://gitforwindows.org/)
