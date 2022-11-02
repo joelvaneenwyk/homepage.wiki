@@ -14,6 +14,8 @@ This is the selection of products installed on a new Windows machine.
 * [GitHub Desktop](https://desktop.github.com/)
 * [Zoom](https://zoom.us/support/download)
 * [Royal TS](https://www.royalapps.com/ts/win/features)
+* [Scoop](https://scoop.sh/)
+* [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
 ### Optional Tools
 
