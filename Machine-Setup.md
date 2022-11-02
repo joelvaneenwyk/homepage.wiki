@@ -10,7 +10,7 @@ This is the selection of products installed on a new Windows machine.
 * [JetBrains Toolbox App](https://www.jetbrains.com/toolbox-app/)
 * [winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/) - [install](https://aka.ms/getwinget)
 * [Visual Studio Code](https://code.visualstudio.com/)
-  * [winget](https://winget.run/pkg/Microsoft/VisualStudioCode): `winget install -e --id Microsoft.VisualStudioCode`
+  * `winget install -e --id Microsoft.VisualStudioCode`
 * [Git for Windows](https://gitforwindows.org/)
   * ⚠️ Enable [Symbolic Links](https://github.com/git-for-windows/git/wiki/Symbolic-Links) during install.
 * [GitHub Desktop](https://desktop.github.com/)
