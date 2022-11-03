@@ -29,6 +29,7 @@ This is the selection of products installed on a new Windows machine.
   * `winget install -e --id Docker.DockerDesktop`
 * [Microsoft C++ Build Tools - Visual Studio](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
   * `winget install Microsoft.VisualStudio.2022.BuildTools`
+* [Node.js](https://nodejs.org/en/download/)
 
 ### Optional Tools
 
