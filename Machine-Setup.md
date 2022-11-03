@@ -16,6 +16,7 @@ This is the selection of products installed on a new Windows machine.
   * ⚠️ Enable [Symbolic Links](https://github.com/git-for-windows/git/wiki/Symbolic-Links) during install.
 * [GitHub Desktop](https://desktop.github.com/)
 * [Zoom](https://zoom.us/support/download)
+  * `winget install -e --id Zoom.Zoom`
 * [Royal TS](https://www.royalapps.com/ts/win/features)
 * Install [Scoop](https://scoop.sh/).
   * Open a PowerShell terminal (version 5.1 or later) and run:
@@ -30,6 +31,7 @@ This is the selection of products installed on a new Windows machine.
 * [Microsoft C++ Build Tools - Visual Studio](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
   * `winget install Microsoft.VisualStudio.2022.BuildTools`
 * [Node.js](https://nodejs.org/en/download/)
+  * `winget install -e --id OpenJS.NodeJS`
 
 ### Optional Tools
 
