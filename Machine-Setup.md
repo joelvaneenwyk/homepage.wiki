@@ -7,6 +7,7 @@ This is the selection of products installed on a new Windows machine.
 * [Wire](https://wire.com/en/download/)
 * [Insync](https://www.insynchq.com/)
 * [iA Writer](https://ia.net/writer)
+* [Hepta](https://heptabase.com/) - A note-taking tool for visual learning.
 * [JetBrains Toolbox App](https://www.jetbrains.com/toolbox-app/)
   * Install [CLion](https://www.jetbrains.com/clion/)
 * [Install](https://aka.ms/getwinget) [winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/)
