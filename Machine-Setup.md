@@ -36,6 +36,7 @@ This is the selection of products installed on a new Windows machine.
 
 ### Optional Tools
 
+* [Everything - voidtools](https://www.voidtools.com/downloads/)
 * HxD Hex Editor
 * Sublime
 * KeePass
