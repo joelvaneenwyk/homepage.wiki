@@ -2,8 +2,13 @@
 
 This is the selection of products installed on a new Windows machine.
 
+### General Setup
+
 * Enable Windows [Developer Mode](https://learn.microsoft.com/en-us/windows/apps/get-started/developer-mode-features-and-debugging)
   * This is required so that you can create symbolic links without running as administrator.
+* Update taskbar to show all items
+  1. Win+R -> `shell:::{05d7b0f4-2121-4eff-bf6b-ed3f69b894d9}` 
+  2. Select `Always show all icons and notifications on the taskbar` 
 * [Wire](https://wire.com/en/download/)
 * [Insync](https://www.insynchq.com/)
 * [iA Writer](https://ia.net/writer)
