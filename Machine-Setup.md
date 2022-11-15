@@ -9,6 +9,9 @@ This is the selection of products installed on a new Windows machine.
 * Update taskbar to show all items
   1. Win+R -> `shell:::{05d7b0f4-2121-4eff-bf6b-ed3f69b894d9}` 
   2. Select `Always show all icons and notifications on the taskbar` 
+
+### Applications
+
 * [Wire](https://wire.com/en/download/)
 * [Insync](https://www.insynchq.com/)
 * [iA Writer](https://ia.net/writer)
