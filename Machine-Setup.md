@@ -9,7 +9,7 @@ This is the selection of products installed on a new Windows machine.
 * Update taskbar to show all items
   1. Win+R -> `shell:::{05d7b0f4-2121-4eff-bf6b-ed3f69b894d9}` 
   2. Select `Always show all icons and notifications on the taskbar` 
-* [OPTIONAL] Install [VIA](https://www.keychron.com/pages/how-to-program-the-backlight-keys-on-via) if using a Keychron mechanical keyboard.
+* **Optional:** Install [VIA](https://www.keychron.com/pages/how-to-program-the-backlight-keys-on-via) if using a Keychron mechanical keyboard.
 
 ### Applications
 
